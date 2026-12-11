@@ -72,9 +72,8 @@ Pinterest is an American image sharing and social media service designed to enab
 
 Everything profiled for Pinterest is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pinterest/](https://apis.io/providers/pinterest/)** — or go straight to one of the APIs or properties below.
 
-### APIs (23)
+### APIs (76)
 
-- [Pinterest Ad API](https://apis.io/apis/pinterest/pinterest-ad-api/) — The Ad API from Pinterest — 63 operation(s) for ad.
 - [Pinterest Board API](https://apis.io/apis/pinterest/pinterest-board-api/) — The Board API from Pinterest — 5 operation(s) for board.
 - [Pinterest Boards API](https://apis.io/apis/pinterest/pinterest-boards-api/) — The Boards API from Pinterest — 1 operation(s) for boards.
 - [Pinterest Business API](https://apis.io/apis/pinterest/pinterest-business-api/) — The Business API from Pinterest — 13 operation(s) for business.
@@ -97,16 +96,113 @@ Everything profiled for Pinterest is published on APIs.io rather than in this re
 - [Pinterest Token API](https://apis.io/apis/pinterest/pinterest-token-api/) — The Token API from Pinterest — 1 operation(s) for token.
 - [Pinterest User API](https://apis.io/apis/pinterest/pinterest-user-api/) — The User API from Pinterest — 11 operation(s) for user.
 - [Pinterest Users API](https://apis.io/apis/pinterest/pinterest-users-api/) — The Users API from Pinterest — 1 operation(s) for users.
+- [Pinterest Ab Tests API](https://apis.io/apis/pinterest/pinterest-ab-tests-api/) — The ab_tests API from Pinterest, for ab_tests.
+- [Pinterest Ad Accounts API](https://apis.io/apis/pinterest/pinterest-ad-accounts-api/) — View analytical information about advertising. Note: If the current operation_user_account (defined by the access token) has access to another user's Ad…
+- [Pinterest Ad API](https://apis.io/apis/pinterest/pinterest-ad-api/) — The Ad API from Pinterest, for ad.
+- [Pinterest Ad Groups API](https://apis.io/apis/pinterest/pinterest-ad-groups-api/) — View, create or update ad groups.
+- [Pinterest Ads API](https://apis.io/apis/pinterest/pinterest-ads-api/) — View, create or update ads.
+- [Pinterest Advanced Auction API](https://apis.io/apis/pinterest/pinterest-advanced-auction-api/) — View, create, or update advanced auction item bid options.
+- [Pinterest Audience Insights API](https://apis.io/apis/pinterest/pinterest-audience-insights-api/) — View audience insights.
+- [Pinterest Audience Sharing API](https://apis.io/apis/pinterest/pinterest-audience-sharing-api/) — View, share, or revoke shared audiences.<br> Audience Sharing endpoints are not available to all apps, if you are interested in using them, reach out to us…
+- [Pinterest Audiences API](https://apis.io/apis/pinterest/pinterest-audiences-api/) — View, create, or update audiences.
+- [Pinterest Billing API](https://apis.io/apis/pinterest/pinterest-billing-api/) — View, create, or update information related to billing.
+- [Pinterest Bulk API](https://apis.io/apis/pinterest/pinterest-bulk-api/) — Create, update, or download ads-related entities in bulk.
+- [Pinterest Business Access Analytics API](https://apis.io/apis/pinterest/pinterest-business-access-analytics-api/) — The business_access_analytics API from Pinterest, for business_access_analytics.
+- [Pinterest Business Access Assets API](https://apis.io/apis/pinterest/pinterest-business-access-assets-api/) — The business_access_assets API from Pinterest, for business_access_assets.
+- [Pinterest Business Access Invite API](https://apis.io/apis/pinterest/pinterest-business-access-invite-api/) — The business_access_invite API from Pinterest, for business_access_invite.
+- [Pinterest Business Access Misc API](https://apis.io/apis/pinterest/pinterest-business-access-misc-api/) — The business_access_misc API from Pinterest, for business_access_misc.
+- [Pinterest Business Access Relationships API](https://apis.io/apis/pinterest/pinterest-business-access-relationships-api/) — The business_access_relationships API from Pinterest, for business_access_relationships.
+- [Pinterest Campaigns API](https://apis.io/apis/pinterest/pinterest-campaigns-api/) — View, create or update campaigns.
+- [Pinterest Catalog Feeds API](https://apis.io/apis/pinterest/pinterest-catalog-feeds-api/) — View and manage catalog feeds.
+- [Pinterest Catalog Items API](https://apis.io/apis/pinterest/pinterest-catalog-items-api/) — View and manage catalog items directly without a feed.
+- [Pinterest Catalog Product Groups API](https://apis.io/apis/pinterest/pinterest-catalog-product-groups-api/) — View and manage catalog product groups using filters.
+- [Pinterest Catalog Reports API](https://apis.io/apis/pinterest/pinterest-catalog-reports-api/) — View and manage reports about catalogs.
+- [Pinterest Catalog Supplemental API](https://apis.io/apis/pinterest/pinterest-catalog-supplemental-api/) — View and manage catalog supplemental items.
+- [Pinterest Conversion Deletion Requests API](https://apis.io/apis/pinterest/pinterest-conversion-deletion-requests-api/) — View, create, or delete conversion data deletion requests.
+- [Pinterest Conversion Eqs API](https://apis.io/apis/pinterest/pinterest-conversion-eqs-api/) — Get the Event Quality Score (EQS) of your conversion signals.
+- [Pinterest Conversion Events API](https://apis.io/apis/pinterest/pinterest-conversion-events-api/) — Submit conversion events via the Pinterest API.
+- [Pinterest Conversion Segments API](https://apis.io/apis/pinterest/pinterest-conversion-segments-api/) — The conversion_segments API from Pinterest, for conversion_segments.
+- [Pinterest Conversion Tags API](https://apis.io/apis/pinterest/pinterest-conversion-tags-api/) — View, create, or update conversion tags.
+- [Pinterest Conversions API](https://apis.io/apis/pinterest/pinterest-conversions-api/) — The conversions API from Pinterest, for conversions.
+- [Pinterest Customer List Uploads API](https://apis.io/apis/pinterest/pinterest-customer-list-uploads-api/) — View, create, or manage customer list uploads.
+- [Pinterest Customer Lists API](https://apis.io/apis/pinterest/pinterest-customer-lists-api/) — View, create, or update customer lists.
+- [Pinterest Customer Segment API](https://apis.io/apis/pinterest/pinterest-customer-segment-api/) — View, create, or update customer segments.
+- [Pinterest Entity History API](https://apis.io/apis/pinterest/pinterest-entity-history-api/) — The entity_history API from Pinterest, for entity_history.
+- [Pinterest Labels API](https://apis.io/apis/pinterest/pinterest-labels-api/) — View, create, or update ad account labels.
+- [Pinterest Lead Ads API](https://apis.io/apis/pinterest/pinterest-lead-ads-api/) — View, create, or update lead ads.
+- [Pinterest Lead Forms API](https://apis.io/apis/pinterest/pinterest-lead-forms-api/) — View lead forms.
+- [Pinterest Leads Export API](https://apis.io/apis/pinterest/pinterest-leads-export-api/) — Create and export leads information from lead ads.
+- [Pinterest Media Library API](https://apis.io/apis/pinterest/pinterest-media-library-api/) — View and manage media library assets.
+- [Pinterest Merchant Status API](https://apis.io/apis/pinterest/pinterest-merchant-status-api/) — The merchant_status API from Pinterest, for merchant_status.
+- [Pinterest Msot Events API](https://apis.io/apis/pinterest/pinterest-msot-events-api/) — Submit Measurement Source of Truth attributed conversion events via the Pinterest API.
+- [Pinterest Notification API](https://apis.io/apis/pinterest/pinterest-notification-api/) — Send notifications.
+- [Pinterest OAuth API](https://apis.io/apis/pinterest/pinterest-oauth-api/) — Generate and refresh OAuth access tokens.
+- [Pinterest Order Lines API](https://apis.io/apis/pinterest/pinterest-order-lines-api/) — View order lines.
+- [Pinterest Overlay Assignment Rules API](https://apis.io/apis/pinterest/pinterest-overlay-assignment-rules-api/) — View, create, update, or delete overlay assignment rules. A rule applies one creative overlay to the catalog products that match its filters, in ad groups…
+- [Pinterest Overlays API](https://apis.io/apis/pinterest/pinterest-overlays-api/) — View, create, update, or delete creative overlays. Creative overlays are transparent PNG images, such as a sale badge, that Pinterest draws on product…
+- [Pinterest Product Group Promotions API](https://apis.io/apis/pinterest/pinterest-product-group-promotions-api/) — View, create, update, or delete information about promoted product groups.
+- [Pinterest Product Tags API](https://apis.io/apis/pinterest/pinterest-product-tags-api/) — Tag products to hero pins.
+- [Pinterest Promotions API](https://apis.io/apis/pinterest/pinterest-promotions-api/) — View, create, update, or delete promotions.
+- [Pinterest Publisher Blocklists API](https://apis.io/apis/pinterest/pinterest-publisher-blocklists-api/) — The publisher_blocklists API from Pinterest, for publisher_blocklists.
+- [Pinterest Rmn Billing Contract API](https://apis.io/apis/pinterest/pinterest-rmn-billing-contract-api/) — The rmn_billing_contract API from Pinterest, for rmn_billing_contract.
+- [Pinterest Schedules API](https://apis.io/apis/pinterest/pinterest-schedules-api/) — View, create, or update ad schedules.
+- [Pinterest Targeting Template API](https://apis.io/apis/pinterest/pinterest-targeting-template-api/) — View, create or update targeting templates.
+- [Pinterest Terms Of Service API](https://apis.io/apis/pinterest/pinterest-terms-of-service-api/) — View Advertising Terms Of Service.
+- [Pinterest Trends API](https://apis.io/apis/pinterest/pinterest-trends-api/) — View trending terms, topics, and product categories.
+- [Pinterest User Account API](https://apis.io/apis/pinterest/pinterest-user-account-api/) — View user accounts associated with a given access token.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/pinterest/](https://apis.io/graphqls/pinterest/pinterest-graphql/)
+- [Pinterest Webhooks](https://apis.io/asyncapis/pinterest/pinterest-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Pinterest Agentic Access](https://apis.io/agentic-access/pinterest/pinterest-agentic-access/)
+
+#### JSON Schema (71)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/pinterest/pinterest-account/)
+- [Ad](https://apis.io/schemas/pinterest/pinterest-ad/)
+- [AdGroupBatchResponseData](https://apis.io/schemas/pinterest/pinterest-ad-group-batch-response-data/)
+- [AdsAnalyticsCreateAsyncRequest](https://apis.io/schemas/pinterest/pinterest-ads-analytics-create-async-request/)
+- [AuthRespondInvitesBody](https://apis.io/schemas/pinterest/pinterest-auth-respond-invites-body/)
+- [Board](https://apis.io/schemas/pinterest/pinterest-board/)
+- [Board section](https://apis.io/schemas/pinterest/pinterest-board-section/)
+- [BoardUpdate](https://apis.io/schemas/pinterest/pinterest-board-update/)
+- [BookClosed](https://apis.io/schemas/pinterest/pinterest-book-closed-response/)
+- [BulkPinAnalyticsResponse](https://apis.io/schemas/pinterest/pinterest-bulk-pin-analytics-response/)
+- [Campaign](https://apis.io/schemas/pinterest/pinterest-campaign/)
+- [catalog](https://apis.io/schemas/pinterest/pinterest-catalog/)
+- [CatalogsCreateReportResponse](https://apis.io/schemas/pinterest/pinterest-catalogs-create-report-response/)
+- [catalogs_feed](https://apis.io/schemas/pinterest/pinterest-catalogs-feed/)
+- [CatalogsFeedProcessingResult](https://apis.io/schemas/pinterest/pinterest-catalogs-feed-processing-result/)
+- [legacy_retail_only](https://apis.io/schemas/pinterest/pinterest-catalogs-feeds-create-request/)
+- [legacy_retail_only](https://apis.io/schemas/pinterest/pinterest-catalogs-feeds-update-request/)
+- [CatalogsItemValidationIssues](https://apis.io/schemas/pinterest/pinterest-catalogs-item-validation-issues/)
+- [CatalogsItems](https://apis.io/schemas/pinterest/pinterest-catalogs-items/)
+- [CatalogsItemsBatch](https://apis.io/schemas/pinterest/pinterest-catalogs-items-batch/)
+- [legacy_retail_only](https://apis.io/schemas/pinterest/pinterest-catalogs-items-batch-request/)
+- [CatalogsItemsRequest](https://apis.io/schemas/pinterest/pinterest-catalogs-items-request/)
+- [CatalogsListProductsByFilterRequest](https://apis.io/schemas/pinterest/pinterest-catalogs-list-products-by-filter-request/)
+- [CatalogsProduct](https://apis.io/schemas/pinterest/pinterest-catalogs-product/)
+- [retail feed based](https://apis.io/schemas/pinterest/pinterest-catalogs-product-group-create-request/)
+- …and 46 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pinterest Context](https://apis.io/jsonld/pinterest/pinterest-context/)
 
 #### Collections (117)
 
@@ -139,11 +235,52 @@ Postman and Open Collection request collections.
 - [Pinterest Counts API](https://apis.io/collections/pinterest/open-pinterest-counts-api/)
 - …and 92 more published on APIs.io
 
-#### Security (1)
+#### Overlays (23)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Pinterest Ad Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-ad-api-phrasing-overlay/)
+- [Pinterest Board Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-board-api-phrasing-overlay/)
+- [Pinterest Boards Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-boards-api-phrasing-overlay/)
+- [Pinterest Business Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-business-api-phrasing-overlay/)
+- [Pinterest Catalogs Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-catalogs-api-phrasing-overlay/)
+- [Pinterest Employers Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-employers-api-phrasing-overlay/)
+- [Pinterest Feeds Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-feeds-api-phrasing-overlay/)
+- [Pinterest Integrations Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-integrations-api-phrasing-overlay/)
+- [Pinterest Invites Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-invites-api-phrasing-overlay/)
+- [Pinterest Items Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-items-api-phrasing-overlay/)
+- [Pinterest Keywords Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-keywords-api-phrasing-overlay/)
+- [Pinterest Media Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-media-api-phrasing-overlay/)
+- [Pinterest Pins Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-pins-api-phrasing-overlay/)
+- [Pinterest Processing Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-processing-api-phrasing-overlay/)
+- [Pinterest Product Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-product-api-phrasing-overlay/)
+- [Pinterest Products Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-products-api-phrasing-overlay/)
+- [Pinterest Reports Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-reports-api-phrasing-overlay/)
+- [Pinterest Resources Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-resources-api-phrasing-overlay/)
+- [Pinterest Search Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-search-api-phrasing-overlay/)
+- [Pinterest Terms Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-terms-api-phrasing-overlay/)
+- [Pinterest Token Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-token-api-phrasing-overlay/)
+- [Pinterest User Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-user-api-phrasing-overlay/)
+- [Pinterest Users Api Phrasing Overlay](https://apis.io/overlays/pinterest/pinterest-users-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Pinterest API Rules](https://apis.io/rules/pinterest/pinterest-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Pinterest Authentication](https://apis.io/security/pinterest/pinterest-authentication/)
 - [Pinterest Domain Security](https://apis.io/security/pinterest/pinterest-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Pinterest Scopes](https://apis.io/scopes/pinterest/pinterest-scopes/)
 
 #### Plans and pricing (1)
 
@@ -170,6 +307,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.pinterest.com/)
 - [Documentation](https://developers.pinterest.com/docs/overview/welcome/)
 - [Getting started](https://developers.pinterest.com/docs/getting-started/connect-app/)
+- [API reference](https://developer.pinterest.com/llms.txt)
 - [Support](https://help.pinterest.com/contact)
 - [Changelog](https://developers.pinterest.com/docs/changelog/changelog/)
 - [Blog](https://medium.com/pinterest-engineering)
@@ -179,18 +317,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 53.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 42.1 |
+| Contract quality | 51.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 28.9 |
+| Access clarity | 27.7 |
 
-**Agent readiness 35.6** — agent-ready
+**Agent readiness 37.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -208,15 +346,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | documented (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pinterest/](https://apis.io/providers/pinterest/).
 
