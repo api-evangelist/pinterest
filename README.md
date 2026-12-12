@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Pinterest is an American image sharing and social media service designed to enable saving and discovery of information like recipes, home, style, motivation, and inspiration on the internet using images and, on a smaller scale, animated GIFs and videos, in the form of pinboards.
+Pinterest is an American image sharing and social media platform that allows users to discover, save, and organize visual content such as images, GIFs, and short videos into collections called pinboards. It serves as a source of inspiration for topics ranging from home décor and fashion to recipes and travel, enabling creators and businesses to reach audiences through visual storytelling and targeted advertising solutions.
 
 **Areas:** Image · Social Media · Video · Social
 
@@ -167,36 +167,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Pinterest Agentic Access](https://apis.io/agentic-access/pinterest/pinterest-agentic-access/)
 
-#### JSON Schema (71)
+#### JSON Schema (175)
 
 The data models the API reads and writes.
 
+- [AbTest](https://apis.io/schemas/pinterest/pinterest-ab-test/)
+- [AbTestBatchUpdate](https://apis.io/schemas/pinterest/pinterest-ab-test-batch-update/)
+- [AbTestCreate](https://apis.io/schemas/pinterest/pinterest-ab-test-create/)
 - [Account](https://apis.io/schemas/pinterest/pinterest-account/)
 - [Ad](https://apis.io/schemas/pinterest/pinterest-ad/)
+- [AdAccountToAdAccountSharedAudience](https://apis.io/schemas/pinterest/pinterest-ad-account-to-ad-account-shared-audience/)
+- [AdAccountToAdAccountSharedAudienceUpdateWithRequiredBody](https://apis.io/schemas/pinterest/pinterest-ad-account-to-ad-account-shared-audience-update-with-required-body/)
+- [AdAccountToBusinessSharedAudience](https://apis.io/schemas/pinterest/pinterest-ad-account-to-business-shared-audience/)
+- [AdAccountsAudience](https://apis.io/schemas/pinterest/pinterest-ad-accounts-audience/)
+- [AdAccountsAudienceCreate](https://apis.io/schemas/pinterest/pinterest-ad-accounts-audience-create/)
+- [AdAccountsAudienceUpdate](https://apis.io/schemas/pinterest/pinterest-ad-accounts-audience-update/)
 - [AdGroupBatchResponseData](https://apis.io/schemas/pinterest/pinterest-ad-group-batch-response-data/)
 - [AdsAnalyticsCreateAsyncRequest](https://apis.io/schemas/pinterest/pinterest-ads-analytics-create-async-request/)
-- [AuthRespondInvitesBody](https://apis.io/schemas/pinterest/pinterest-auth-respond-invites-body/)
-- [Board](https://apis.io/schemas/pinterest/pinterest-board/)
-- [Board section](https://apis.io/schemas/pinterest/pinterest-board-section/)
-- [BoardUpdate](https://apis.io/schemas/pinterest/pinterest-board-update/)
-- [BookClosed](https://apis.io/schemas/pinterest/pinterest-book-closed-response/)
-- [BulkPinAnalyticsResponse](https://apis.io/schemas/pinterest/pinterest-bulk-pin-analytics-response/)
-- [Campaign](https://apis.io/schemas/pinterest/pinterest-campaign/)
-- [catalog](https://apis.io/schemas/pinterest/pinterest-catalog/)
-- [CatalogsCreateReportResponse](https://apis.io/schemas/pinterest/pinterest-catalogs-create-report-response/)
-- [catalogs_feed](https://apis.io/schemas/pinterest/pinterest-catalogs-feed/)
-- [CatalogsFeedProcessingResult](https://apis.io/schemas/pinterest/pinterest-catalogs-feed-processing-result/)
-- [legacy_retail_only](https://apis.io/schemas/pinterest/pinterest-catalogs-feeds-create-request/)
-- [legacy_retail_only](https://apis.io/schemas/pinterest/pinterest-catalogs-feeds-update-request/)
-- [CatalogsItemValidationIssues](https://apis.io/schemas/pinterest/pinterest-catalogs-item-validation-issues/)
-- [CatalogsItems](https://apis.io/schemas/pinterest/pinterest-catalogs-items/)
-- [CatalogsItemsBatch](https://apis.io/schemas/pinterest/pinterest-catalogs-items-batch/)
-- [legacy_retail_only](https://apis.io/schemas/pinterest/pinterest-catalogs-items-batch-request/)
-- [CatalogsItemsRequest](https://apis.io/schemas/pinterest/pinterest-catalogs-items-request/)
-- [CatalogsListProductsByFilterRequest](https://apis.io/schemas/pinterest/pinterest-catalogs-list-products-by-filter-request/)
-- [CatalogsProduct](https://apis.io/schemas/pinterest/pinterest-catalogs-product/)
-- [retail feed based](https://apis.io/schemas/pinterest/pinterest-catalogs-product-group-create-request/)
-- …and 46 more published on APIs.io
+- [AdsCreditDiscountsResponse](https://apis.io/schemas/pinterest/pinterest-ads-credit-discounts-response/)
+- [AdvancedAuctionItems](https://apis.io/schemas/pinterest/pinterest-advanced-auction-items/)
+- [AdvancedAuctionItemsGetRequest](https://apis.io/schemas/pinterest/pinterest-advanced-auction-items-get-request/)
+- [AdvancedAuctionItemsSubmitRequest](https://apis.io/schemas/pinterest/pinterest-advanced-auction-items-submit-request/)
+- [AdvancedAuctionProcessedItems](https://apis.io/schemas/pinterest/pinterest-advanced-auction-processed-items/)
+- [AdvertiserDefinedEvent](https://apis.io/schemas/pinterest/pinterest-advertiser-defined-event/)
+- [AdvertiserDefinedEventProcessingRecord](https://apis.io/schemas/pinterest/pinterest-advertiser-defined-event-processing-record/)
+- [AdvertiserDefinedEventsCreateRequest](https://apis.io/schemas/pinterest/pinterest-advertiser-defined-events-create-request/)
+- [AgencyOwnedAdAccountRequest](https://apis.io/schemas/pinterest/pinterest-agency-owned-ad-account-request/)
+- [AgencyOwnedPartnerAdAccountRequestCreate](https://apis.io/schemas/pinterest/pinterest-agency-owned-partner-ad-account-request-create/)
+- [AllowedDomains](https://apis.io/schemas/pinterest/pinterest-allowed-domains/)
+- [AssetGroupInputCreate](https://apis.io/schemas/pinterest/pinterest-asset-group-input-create/)
+- …and 150 more published on APIs.io
 
 #### JSON-LD (1)
 
